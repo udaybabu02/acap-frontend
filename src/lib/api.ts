@@ -1,8 +1,8 @@
 // Pointing exactly to your Java Spring Boot server
-const BASE_URL = 'http://localhost:8090/api';
+const baseURL = "https://acap-backend.onrender.com/api";
 
 export const api = async (endpoint: string, options: RequestInit = {}) => {
-  const url = `${BASE_URL}${endpoint}`;
+  const url = `${baseURL}${endpoint}`;
   
   // Ensure we are sending JSON data
   const headers = {
